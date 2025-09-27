@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+        }
+        table tr td {
+            width: 1500px;
+
+            table-layout: fixed;
+            /* Ensures equal column widths */
+            height: auto;
+
+        }
+
+
+        .header-nav {
+            width: 100%;
+            min-height: 100px;
+           
+        }
+
+        .bf1 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            width: 100%;
+        }
+
+        .bf1-left {
+            flex-basis: 30%;
+            height: 70px;
+        }
+
+        .bf1-center {
+            height: auto;
+            text-align: center;
+        }
+       
+        .nav{
+            padding: 20px;
+
+        }
+        .nav a{
+            text-align: center;
+            text-decoration: none;
+            color: black;
+            letter-spacing: 2px;
+            font-size: 18px;
+        }
+       .nav a::after{
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: #C8ACD6;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+        
+       }
+       .nav a:hover::after{
+        width: 100%;
+       }
+        .hero {
+            background-image: url(picture/event\ picture.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 500px;
+            margin-left: 0;
+            margin-right: 0;
+        }
+
+        .font {
+            font-size: 50px;
+            font-weight: bolder;
+            
+            text-align: center;
+            color: white;
+            line-height: 80px;
+
+        }
+
+        .hero div {
+
+            text-align: center;
+
+        }
+
+        .hero button {
+            padding: 10px;
+            border: none;
+            background-color: #C8ACD6;
+        }
+
+        .hero button a {
+            color: white;
+            text-decoration: none;
+
+        }
+
+        .b2{
+            width: 100%;
+            height: 500px;
+            
+        }
+        .bf2{
+            display: flex;
+        }
+        .bf2-left{
+            flex-basis: 30%;
+            height: 400px;
+            background-color: white;
+            margin-top: 40px;
+           
+        }
+        .bf2-center{
+            width: 40%;
+            height: 400px;
+            
+            padding: 20px;
+            margin-top: 40px;
+            margin-left: 0;
+            margin-right: 0;
+            box-sizing: border-box;
+        }
+        .btn{
+            display: inline-block;
+            text-decoration: none;
+            background-color: brown;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: white;
+            margin-left: 200px;
+        }
+        .t1{
+            width: 100%;
+            height: auto;
+            
+            margin: 0 auto;
+        }
+        .t1 h2{
+            margin-bottom: 50px;
+        }
+
+        .b3{
+            width: 90%;
+            height: 600px;
+            
+            margin: 0 auto;
+
+        }
+
+        .bf3{
+            display: flex;
+        }
+        .bf3-left{
+            flex-basis: 30%;
+            height: 500px;
+           
+            margin-right: 40px;
+            margin-top: 40px;
+            
+            box-sizing: border-box;
+            
+        }
+        .bf3-center{
+            flex-basis: 35%;
+            height: 600px;
+          
+            margin-right: 40px;
+            box-sizing: border-box;
+            
+        }
+        .bf3-right{
+            flex-basis: 30%;
+            height: 500px;
+            margin-top: 40px;
+           
+            box-sizing: border-box;
+            
+        }
+        
+       .b4{
+        width: 100%;
+        height: 450px;
+       
+        margin: 0 auto;
+       }
+       .bf4{
+        display: flex;
+       }
+       .bf4-left{
+        flex-basis: 40%;
+        height: 450px;
+        
+       }
+       .bf4-right{
+        flex-basis: 50%;
+        height: 350px;
+        
+        margin-top: 50px;
+        
+        box-sizing: border-box;
+       }
+       .box{
+        display: flex;
+       }
+       .box-1{
+        flex-basis: 35%;
+        height: 250px;
+        
+        margin-left: 120px;
+        margin-top: 180px
+       
+
+        
+       }
+       .box-2{
+        flex-basis: 45%;
+        height: 400px;
+        
+        margin-top: 35px;
+       }
+       .b5{
+        width: 100%;
+        height: 350px;
+      
+       }
+       .bf5{
+        display: flex;
+       }
+       .bf5-left{
+        flex-basis:  50%;
+        height: 250px;
+        margin-top: 50px;
+        box-sizing: border-box;
+        
+       }
+       .bf5-right{
+        flex-basis: 40%;
+        height: 350px;
+        margin-left: 50px;
+        box-sizing: border-box;
+        background-color: gainsboro;
+       }
+        h2 {
+            text-align: center;
+           
+        }
+
+        p {
+            line-height: 50px;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .nav2-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: black;
+            border: 1px solid black;
+            padding: 12px 34px;
+            font-size: 16px;
+            background-color: transparent;
+            position: relative;
+
+        }
+
+      
+
+        .bgc {
+            background: #C8ACD6;
+        }
+
+        .bgc td {
+            text-align: center;
+        }
+
+        .bt {
+            background-color: #C8ACD6;
+            padding: 10px;
+            border: none;
+            text-align: center;
+
+        }
+
+        .bt a {
+            color: white;
+            text-decoration: none;
+        }
+
+        a.cl {
+            display: block;
+            text-decoration: none;
+            color: #C8ACD6;
+            text-align: center;
+            font-size: 16px;
+            font-weight: 300;
+        }
+
+        .icon {
+            font-size: 40px;
+        }
+        .footer{
+            width: 100%;
+            height: 150px;
+           
+        }
+        .footerf{
+            display: flex;
+        }
+        .left{
+            flex-basis: 20%;
+            height: 150px;
+            margin-top: 30px;
+            margin-left: 50px;
+            box-sizing: border-box;
+        }
+        .center{
+            flex-basis: 25%;
+            height: 150px;
+            margin-top: 40px;
+            box-sizing: border-box;
+            
+            margin-left: 200px;
+        }
+        .right{
+            flex-basis: 20%;
+            height: 150px;
+            margin-top: 40px;
+            box-sizing: border-box;
+            margin-left: 90px;
+           
+        }
+        .ef{
+            width: 100%;
+            height: auto;
+            margin: 0auto;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header-nav">
+        <div class="bf1">
+            <div class="bf1-left">
+            </div>
+            <div class="bf1-center">
+                <a href="Home page.html"><img src="picture/screen shot01.png" alt="logo"></a>
+            </div>
+            <div style="display: flex; justify-content: end; align-items: center; padding-inline: 12px;">
+               
+                <a href="https://www.instagram.com/" style="color: black;">
+                    <i class="fa-brands fa-instagram icon"></i>
+                </a>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.facebook.com/login.php/" style="color: black;">
+                    <i class="fa-brands fa-facebook icon"></i>
+                </a>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.youtube.com/" style="color: black;">
+                    <i class="fa-brands fa-youtube icon"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <hr style="border: px solid  #C8ACD6;" width="800px">
+
+   
+<table width="80%" height="80px" align="center">
+    <tr height="80px" class="nav">
+        <td align="center" valign="middle"><a href="About us.html">About us</a></td>
+        <td align="center" valign="middle"><a href="Service.html">Service</a></td>
+        <td align="center" valign="middle"><a href="package page.html">Package</a></td>
+        <td align="center" valign="middle"><a href="Blog.html">Blog</a></td>
+        <td align="center" valign="middle"><a href="Portfolio.html">Portfolio</a></td>
+        <td align="center" valign="middle"><a href="Contact us.html">Contact us</a></td>
+    </tr>
+</table>
+
+    <table cellpadding="0" cellspacing="0" width="100%">
+
+
+        <tr class="hero">
+            <td>
+                <h1 class="font">Create Unforgetable Memories <br> With <br> MEMO CREATION</h1>
+               
+            </td>
+        </tr>
+        </table>
+
+        
+
+        <div class="b2">
+            <div class="bf2">
+                <div class="bf2-left"><img src="picture/e6.jpg" alt="" width="100%" height="500px" ></div>
+                <div class="bf2-center"><h1 style="text-align: center; margin-top: 0px;">Our Service</h1>
+                <p>We provide a variety of event planning services to make your occasion special. From themed events and
+                    marquee festivities to special occasions and fundraisers, we manage every aspect with precision. We
+                    provide unique meals, custom-themed décor and props, professional invites, and cutting-edge sound
+                    and lighting. Whether you require entertainment, event coordination, or print services, we offer
+                    full solutions to make your event seamless and unforgettable.</p><a href="package page.html" class="btn">Get Service</a></div>
+                <div class="bf2-left"><img src="picture/e4.jpg" alt="" width="100%" height="500px"></div>
+            </div>
+        </div>   
+<br><br><br>
+
+<div class="b4">
+    <div class="bf4">
+        <div class="bf4-left"><div class="box">
+            <div class="box-1"> <img src="picture/h1.jpg" alt="" width="100%" height="100%"></div>
+            <div class="box-2"><img src="picture/h2.jpg" alt="" width="100%" height="100%"></div>
+        </div></div>
+        <div class="bf4-right"><h2 style="margin-top: 30px;">"Themed Event" </h2>
+        <p style="text-align: justify; padding: 20px;">Memo Creation specializes in creating themed events like fascinating masquerade balls, colorful 80s parties, and exquisite black-tie galas. We offer customized décor, accessories, and entertainment to bring your selected theme to life, assuring an immersive and engaging experience for all of your visitors. 
+        </p>
+        </div>
+    </div>
+</div>
+
+
+    <div class="b5">
+        <div class="bf5">
+           
+            <div class="bf5-left">
+                <h2 style="margin-top: 30px;">"Special Celebration"</h2><p style="text-align: justify; padding: 20px;">Memo Creation provides individualized planning and execution for special occasions such as birthdays, anniversaries, and corporate festivities. We handle every detail, from custom cuisine and decorations to expert entertainment, ensuring that your event is both memorable and flawlessly performed.</p>
+            </div>
+            <div class="bf5-right">
+                <img src="picture/h5.jpg" alt="" width="100%" height="100%">
+                </div>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <div class="t1"><h2>Our Recent Work</h2></div>
+
+    <div class="b3">
+        <div class="bf3">
+            <div class="bf3-left"><img src="picture/e0.jpg" alt="" width="100%" height="100%" style="border-radius: 20px;"></div>
+            <div class="bf3-center"><img src="picture/e7.jpg" alt="" width="100%" height="100%" style="border-radius: 20px;"></div>
+            <div class="bf3-right"><img src="picture/e01.jpg" alt="" width="100%" height="100%" style="border-radius: 20px;"></div>
+        </div>
+    </div>
+<br><br><br>
+<table width="100%" height="auto">
+    <tr>
+        <td align="center"><a href="Portfolio.html" class="nav2-btn" align="center">View all</a></td>
+    </tr>
+</table>
+<br><br><br><br><br>
+    <table width="100%" height="500px" style="background-color:papayawhip ;">
+        <tr>
+            <td width="400px" align="center" valign="middle"> <img src="picture/screen shot02.png" alt="" width="100%">
+            </td>
+            <td>
+                <h2>"What we stand For"</h2>
+                <p>Not all events are created equal, and planning with a partner that is fully invested in your joy
+                    creates space for you to be fully present. We take our events seriously and fully immerse ourselves
+                    with the creative attention each client deserves. Our team dedicates our calendar to a handful of
+                    events annually so that we can focus our efforts on you. Every piece of your weekend is custom
+                    designed and produced by our team. After all, you’re worth it.
+                    <a href="About us.html" class="cl">Click to Learn More</a>
+                </p>
+
+            </td>
+
+        </tr>
+    </table>
+    <br><br><br><br><br>
+
+  
+<hr>
+    <div class="footer">
+        <div class="footerf">
+            <div class="left"><img src="picture/screen shot01.png" alt="">
+            
+            </div>
+            <div class="center"> <p style="font-size: 16px; text-align: justify; line-height: 18px;">Contact address: No(209/A) , Times City Campus <br> Kamayut Township, YOngon <br>Contact Number : +95 912 345 567 <br> Contact Mail : Memo Creation@gmail.com</p></div>
+            <div class="right"><a href="#" style="color: black; line-height: 30px; text-decoration: none;">Back to top</a> | <a href="Home page.html" style="color: black; line-height: 20px; text-decoration: none;">View home page</a> 
+            
+                <div style="display: flex;  padding-inline: 12px; margin-top: 20px;">
+               
+                    <a href="https://www.instagram.com/" style="color: black;">
+                        <i class="fa-brands fa-instagram icon"></i>
+                    </a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.facebook.com/login.php/" style="color: black;">
+                        <i class="fa-brands fa-facebook icon"></i>
+                    </a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.youtube.com/" style="color: black;">
+                        <i class="fa-brands fa-youtube icon"></i>
+                    </a>
+                </div>
+    
+           
+        </div>
+       
+    </div>
+
+    <div class="ef">&copf;Neon IT Daphney - All Right reserved</div>
+    <br><br>
+</body>
+
+
+</html>

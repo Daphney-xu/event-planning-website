@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memo Creation Service page</title>
+    <style>
+         table tr td {
+            width: 1500px;
+            
+            table-layout: fixed; /* Ensures equal column widths */
+            height: auto;
+            
+        } 
+
+        
+        .header td{
+            width: 400px;
+            text-align: center;
+        }
+       
+        .header td a{
+            text-decoration: none;
+            text-transform: uppercase;
+            color: black;
+
+        }
+        .header td a:hover{
+            color: #C8ACD6;
+            
+        }
+        
+        .package h1{
+            font-size: 36px;
+            font-weight: 600;
+        }
+        .package p{
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 22px;
+            padding: 10px;
+            letter-spacing: 2px;
+            color: #777;
+        }
+        .b1{
+            width: 100%;
+            height: 600px;
+            background-color: #F5EFE6;
+        }
+        .bf1{
+            display: flex;
+        }
+
+        .bfb1-left{
+            flex-basis: 40%;
+            height: 600px;
+            
+            margin-left: 40px;
+            padding: 20px;
+        }
+        .bfb1-right{
+            flex-basis: 30%;
+            height: 400px;
+            background-color: #fff;
+            margin-top: 100px;
+            margin-left: 150px;
+            box-sizing: border-box;
+        }
+        .u1{
+           flex-basis: 30%;
+           height: 400px;
+           background-color: #fff;
+
+           
+        }
+        .adjs1{
+            font-size: 50px;
+            font-family: Palace Script Mt;
+            
+        }
+        .adjs2{
+            
+            text-align: justify;
+            color: black;
+            line-height: 25px;
+            font-size: 18px;
+            margin-left: 20px;
+        }
+        .adjs1::before{
+            content: '';
+            position: absolute;
+            height: 40%;
+            width: 1px;
+            background: black;
+        }
+        
+        h3{
+            text-align: center;
+            font-weight: 600;
+            margin: 10px 0;
+        
+
+        }
+       
+        .cta{
+            margin: 100px auto;
+            width: 80%;
+            background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(picture/cta1.jpg);
+            background-position: center;
+            background-size: cover;
+            border-radius: 10px;
+            text-align: center;
+            padding: 100px 0;
+        }
+        .cta h1{
+            color: #fff;
+            margin-bottom: 40px;
+            padding: 0;
+
+        }
+        .hero-btn{
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            background-color: transparent;
+            position: relative;
+         
+        }
+        .hero-btn:hover{
+            border: #C8ACD6;
+            background: #C8ACD6;
+            transition: 1s;
+        }
+        
+        .c1{
+            width: 100%;
+            height: 100px;
+            
+        }
+        .c1 h1,p{
+            text-align: center;
+        }
+        
+
+        
+       .adj{
+        font-family: Palace Script Mt;
+        font-size: 60px;
+        color: #C8ACD6;
+        font-weight: 300;
+
+       }
+       .container2{
+        width: 80%;
+        height: 500px;
+        
+        margin: 0 auto;
+
+       }
+       .container2-b{
+        display: flex;
+       }
+       .left-b{
+        width: 300px;
+        height: 500px;
+        
+       
+        margin-left: 30px;
+        
+       }
+       .right-b{
+        width: 600px;
+        height: 300px;
+
+        background-color: #ccc;
+        margin: 0 auto;
+        margin-top: 100px;
+        border-radius: 20px;
+        padding: 10px;
+       }
+    .adj2{
+        text-align: left;
+        line-height: 40px;
+        color: black;
+    }
+    .left-b1{
+        width: 300px;
+        height: 400px;
+        
+        
+        margin-right: 30px;
+    }
+    .right-b1{
+        width: 600px;
+        height: 250px;
+
+        background-color: #ccc;
+        margin: 0 auto;
+        margin-top: 100px;
+        border-radius: 20px;
+        padding: 10px;
+    }
+    .package{
+            width: 80%;
+            margin: auto;
+            text-align: center;
+            padding-top: 100px;
+        }
+    .b2{
+            width: 100%;
+            height: 600px;
+           
+            margin-top: 40px;
+        }
+    .bf2{
+            display: flex;
+        }
+    .bfb1-1-left{
+            flex-basis: 25%;
+            height: 600px;
+            padding: 10px;
+            margin-left: 150px;
+            background-color: #EEEDEB;
+            box-sizing: border-box;
+
+        }
+       
+    .adj4{
+            text-align: center;
+            font-size: 20px;
+        }
+    .adj5{
+            text-align: justify;
+            font-size: 20px;
+            line-height: 20px;
+        }
+    .bfb1-2-center{
+            flex-basis: 25%;
+            height: 600px;
+            padding: 10px;
+            background-color: #EEEDEB;
+            box-sizing: border-box;
+            margin-left: 30px;
+        }
+    .bfb1-3-right{
+            flex-basis: 25%;
+            height: 600px;
+            padding: 10px;
+            background-color: #EEEDEB;
+            box-sizing: border-box;
+            margin-left: 30px;
+        }
+    .adj6{
+            margin-top: 60px;
+            margin-left: 110px;
+        }
+    .btn{
+            display: inline-block;
+            text-decoration: none;
+            background-color: brown;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: white;
+        }
+    .btn1{
+            display: inline-block;
+            text-decoration: none;
+            background-color: brown;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: white;
+            margin-top: 15px;
+     }
+    .bfb1-1-left:hover{
+            background-color: #F5DAD2;
+        }
+    .bfb1-2-center:hover{
+            background-color: #F5DAD2;
+        }
+    .bfb1-3-right:hover{ background-color: #F5DAD2;}
+    </style>
+</head>
+
+<body>
+        <table  cellpadding="0" cellspacing="0">
+            <tr class="header">
+                <td><a href="About us.html" style="font-size: 16px; letter-spacing: 2px;">About us</a></td>
+                <td><a href="Service.html" style="font-size: 16px; letter-spacing: 2px;">Service</a></td>
+                <td><a href="package page.html" style="font-size: 16px; letter-spacing: 2px;">Package</a></td>
+                <td><a href="Home page.html" style="font-size: 16px; letter-spacing: 2px;"><img src="picture/screen shot01.png" alt="logo"></a></td>
+                <td><a href="Blog.html" style="font-size: 16px; letter-spacing: 2px;">Blog</a></td>
+                <td><a href="Portfolio.html" style="font-size: 16px; letter-spacing: 2px;">Protfolio</a></td>
+                <td><a href="Contact us.html" style="font-size: 16px; letter-spacing: 2px;">Contact us</a></td>
+            </tr>
+    </table>
+    <div class="c1">
+        <h1>Destination Event Planning</h1>
+            <p>SUPPORTING YOU WITH THE INTENTIONAL <br> CREATIVITY YOUR JOURNEY DESERVES</p>
+            <hr style="border: px solid  black;" width="500px" align="center">
+        </div>
+
+       
+<br><br><br><br>
+
+        <div class="b1">
+            <div class="bf1">
+                <div class="bfb1-left"><h1 class="adjs1">Your Story Our Creation</h1><p class="adjs2">At Memo Creation, we are dedicated to making every event extraordinary with our wide range of tailored services. Whether you’re hosting a themed event, a marquee gathering, or a special celebration, our team excels in bringing your unique vision to life. We offer a full suite of services including top-notch entertainment options, bespoke catering designed to fit your tastes, and custom-themed decorations and props to create a stunning visual impact.</p><p class="adjs2">This competence covers business invitations and printing services that create a theme of the occasion, and professional sound and light equipment to display an ideal atmosphere. Also, our core competence is in the provision of effective and efficient fund raising services to the client thus meeting their objective. Memo Creation makes event planning easy, efficient and stress-free where your event is effectively organised to meet your ideas and prepared to make a good impression on the guests.
+
+                </p></div>
+                <div class="bfb1-right"><img src="picture/ii6.jpg" alt="" width="100%" height="400px"></div>
+                <div class="u1"><img src="picture/ep2.jpg" alt=""  width="100%" height="400px"></div>
+                
+            </div>
+        </div>
+    <br><br><br>
+    <table width="100%">
+        <tr>
+            <td align="center" class="adj">Planning Services</td>
+        </tr>
+    </table>
+    <br><br><br><br>
+
+    <div class="container2">
+        <div class="container2-b">
+        <div class="left-b"><img src="picture/t1.jpg" alt="" width="300px" height="500px" style="border-radius: 40px;"></div>
+        <div class="right-b">
+            <h3>Preplanning Production</h3>
+            <p class="adj2">Curating your vendor team to match your style & guest experience <br>Refining and communicating your overall timeline & plan <br> Menu development & catering detail management
+                <br> Communication liaison with venue and vendors for production schedule <br> Establishing meeting schedule & appointments for entire planning process
+
+            </p>
+        </div>
+    </div>
+    </div>
+    
+    <div class="container2">
+        <div class="container2-b">
+        <div class="right-b1">
+            <h3>Design</h3>
+            <p class="adj2">Creating an individualized mood board & color palette <br> Building custom layouts via our custom design program be
+                Curating custom installs and plans designed for guest experience <br> Managing the printing suite design and presence</p>
+        </div>
+        <div class="left-b1">
+            <img src="picture/t2.webp" alt="" width="300px" height="400px" style="border-radius: 40px;">
+        </div>
+    </div>
+    </div>
+
+    <div class="container2">
+        <div class="container2-b">
+        <div class="left-b"><img src="picture/t3.jpg" alt="" width="300px" height="500px" style="border-radius: 40px;"></div>
+        <div class="right-b">
+            <h3>Onsite Production</h3>
+            <p class="adj2">Staffing your event needs with our team of event managers <br>Supporting setup of all vendor components <br> Partnering with Venue to manage onsite expectations
+                <br> Guest & Timeline Management throughout the experience <br> Overseeing cleanup & load out of all
+            </p>
+        </div>
+
+    </div>
+    </div>
+
+    <section class="package">
+        <h1> Package We Offer</h1>
+        <p>PROVIDING THE MOST SUTIABLE PACKAGE FOR EVERYONE</p>
+    
+        
+   
+
+    </section>
+    
+    <div class="b2">
+        <div class="bf2">
+            <div class="bfb1-1-left"><img src="picture/ep2.jpg" alt="" width="100%" height="300px"><h2 class="adj4">Bronze Package</h2> <p class="adj5">Bronze Package services consist of room decorations, making of table centerpieces, offering of a cold buffet, and basic services of a DJ. It is an affordable package that offers services for almost all aspects within an event that can be quite memorable.
+            </p><div class="adj6"><a href="package page.html" class="btn1">Detail information</a></div></div>
+            <div class="bfb1-2-center"><img src="picture/ep3.jpg" alt="" width="100%" height="300px"><h2 class="adj4">Silver Package</h2> <p class="adj5">The Silver Package includes upgraded room and table décor, live band entertainment, a gourmet cold buffet with soft drinks, personalized invites, and party cleaning. It also includes unique invitations and party cleanup to ensure a more professional occasion.
+            </p><div class="adj6"><a href="package page.html" class="btn">Detail information</a></div></div>
+            <div class="bfb1-3-right"><img src="picture/ep4.jpg" alt="" width="100%" height="300px"><h2 class="adj4">Gold Package</h2> <p class="adj5">The Gold Package includes premium room and table decorations, live music and magician entertainment, a hot and cold buffet, and soft drinks. It also covers event staff, guest housing, and transportation arrangements.</p><div class="adj6">
+                <a href="package page.html" class="btn1">Detail information</a></div></div>
+        </div>
+    </div>
+
+        
+    
+    
+    
+
+    <section class="cta">
+        <h1>Enroll For Our Service <br>Anywhere From The World</h1>
+        <a href="Contact us.html" class="hero-btn">CONTACT US</a>
+    </section>
+
+    <br><br>
+    <hr>
+    <table width="1500px" height="150px">
+        <tr>
+            <td width="375px" align="center">
+              Yangon Latha township <br> Street Latha CA 94158 <br>Tel:123-456-789 <br>
+              info@mysite.com
+            </td>
+            <td width="375px" align="center">
+                <span>2024 by Memo Creation</span> <br> <span>Productly created with</span> <br> <span>Neon.com</span>
+            </td>
+            <td width="75px" align="center">
+                <a href="https://www.youtube.com/" target="_blank"><img src="picture/yicon-removebg-preview.png" alt="icon" width="100px" height="100px"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.facebook.com/" target="_blank"><img src="picture/ficon-removebg-preview.png" alt="icon" width="75px" height="75px"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.instagram.com/" target="_blank"><img src="" alt=""><img src="picture/i3-removebg-preview.png" alt="icon" width="100px" height="100px"></a>
+            </td>
+            </td>
+            </td>
+            </td>
+                
+        </tr>
+
+    
+        
+
+
+           
+</body>
+</html>

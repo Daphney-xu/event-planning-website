@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         body {
+            padding: 0;
+            margin: 0;
+        }
+
+         table tr td {
+            width: 1200px;
+
+            table-layout: fixed;
+            /* Ensures equal column widths */
+
+        }
+
+        img {
+            object-fit: cover;
+        }
+
+        .header-nav {
+            width: 100%;
+            min-height: 100px;
+           
+        }
+
+        .bfb1 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            width: 100%;
+        }
+
+        .bf1-left {
+            flex-basis: 30%;
+            height: 70px;
+        }
+
+        .bf1-center {
+            height: auto;
+            text-align: center;
+        }
+       
+        .nav{
+            padding: 20px;
+
+        }
+        .nav a{
+            text-align: center;
+            text-decoration: none;
+            color: black;
+            letter-spacing: 2px;
+            font-size: 18px;
+        }
+       .nav a::after{
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: #C8ACD6;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+        
+       }
+       .nav a:hover::after{
+        width: 100%;
+       }
+       .icon {
+            font-size: 40px;
+        }
+        .title {
+            text-align: center;
+            font-size: 100px;
+            color: #C8ACD6;
+            margin: 0 auto;
+            letter-spacing: 0px;
+            font-family: Palace Script Mt;
+            
+            
+        }
+        .box1{
+            width: 1226px;
+            height: 614px;
+            margin: 0 auto;
+           
+            margin-top: 30px;
+        }
+       .i-box{
+        margin: 0;
+        list-style: none;
+        padding: 0;
+       }
+       .i-box li{
+        float: left;
+            width: 234px;
+            height: 614px;
+            background-color: burlywood;
+        
+            margin-right: 14px;
+            border-radius: 20px;
+       }
+       .i-box li:last-child{
+        margin-right: 0;
+        border-radius: 20px;
+       }
+       .img{
+        z-index: 50;
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+       }
+       
+       .lio{
+        letter-spacing: 2px;
+        text-align: center;
+        padding: 15px;
+
+       }
+       .nav1 a{
+        color: black;
+        text-decoration: none;
+        letter-spacing: 2px;
+        
+       }
+       .nav1 a::after{
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: #C8ACD6;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+        
+       }
+       .nav1 a:hover::after{
+        width: 100%;
+       }
+       .gallery{
+        width: 1356px;
+        height: 614px;
+        margin: auto;
+       }
+       .gallery ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+       }
+
+       .gallery li{
+        float: left;
+            width: 325px;
+            height: 300px;
+            background-color: burlywood;
+        
+            margin-right: 14px;
+            margin-bottom: 14px;}
+        .justify{
+            z-index: 50px;
+            width: 100%;
+            height: 100%;
+        }
+
+        .footerf{
+            display: flex;
+        }
+        .left{
+            flex-basis: 20%;
+            height: 150px;
+            margin-top: 30px;
+            margin-left: 50px;
+            box-sizing: border-box;
+        }
+        .center{
+            flex-basis: 25%;
+            height: 150px;
+            margin-top: 40px;
+            box-sizing: border-box;
+            
+            margin-left: 200px;
+        }
+        .right{
+            flex-basis: 20%;
+            height: 150px;
+            margin-top: 40px;
+            box-sizing: border-box;
+            margin-left: 90px;
+           
+        }
+        .ef{
+            width: 100%;
+            height: auto;
+            margin: 0auto;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="header-nav">
+        <div class="bfb1">
+            <div class="bf1-left">
+            </div>
+            <div class="bf1-center">
+                <a href="Home page.html"><img src="picture/screen shot01.png" alt="logo"></a>
+            </div>
+            <div style="display: flex; justify-content: end; align-items: center; padding-inline: 12px;">
+               
+                <a href="https://www.instagram.com/" style="color: black;">
+                    <i class="fa-brands fa-instagram icon"></i>
+                </a>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.facebook.com/login.php/" style="color: black;">
+                    <i class="fa-brands fa-facebook icon"></i>
+                </a>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.youtube.com/" style="color: black;">
+                    <i class="fa-brands fa-youtube icon"></i>
+                </a>
+            </div>
+
+        </div>
+    </div>
+    <hr style="border: px solid  #C8ACD6;" width="800px">
+
+   
+<table width="80%" height="80px" align="center">
+    <tr height="80px" class="nav">
+        <td align="center" valign="middle"><a href="About us.html">About us</a></td>
+        <td align="center" valign="middle"><a href="Service.html">Service</a></td>
+        <td align="center" valign="middle"><a href="package page.html">Package</a></td>
+        <td align="center" valign="middle"><a href="Blog.html">Blog</a></td>
+        <td align="center" valign="middle"><a href="Portfolio.html">Portfolio</a></td>
+        <td align="center" valign="middle"><a href="Contact us.html">Contact us</a></td>
+    </tr>
+</table>
+<hr style="border: px solid  #C8ACD6;" width="1100px">
+        <table width="100%" height
+        auto>
+           
+    
+    
+    
+             <tr height="10px">
+                <td align="center" width="100%">
+                    <div class="title">
+                        Latest Event
+                       
+    
+                    </div>
+
+                   
+    
+    
+                </td>
+            </tr>
+           
+            
+        </table>
+
+        <div class="box1">
+            
+            <ul class="i-box">
+                <li>
+                    
+                    <img src="picture/screen shot1.png" alt="" class="img">
+                   
+                </li>
+                <li>
+                    <img src="picture/screen shot2.png" alt="" class="img">
+                </li>
+                <li>
+                    <img src="picture/screen shot 3.png" alt="" class="img">
+                </li>
+                <li>
+                    <img src="picture/Screen shot 4.png" alt="" class="img">
+                </li>
+                <li>
+                    <img src="picture/Screen shot 5.png" alt="" class="img">
+                </li>
+            </ul>
+           
+        </div>
+       <br><br><br><br>
+       <table width="1500px">
+       <tr height="10px">
+        <td>
+            <div class="title">
+                Gallery
+               
+
+            </div>
+
+        </td>
+        </tr>
+        <tr>
+            <td align="center">
+                <hr style="border: px solid  #C8ACD6;" width="500px">
+            </td>
+        </tr>
+    </table>
+<br>
+   
+    <table width="800px" height="auto"  align="center">
+        <tr class="nav1">
+            
+            <td  align="center"><a href="#fundrasing">FUNDRASING</a></td>
+            <td  align="center"><a href="#themed">THEMED</a></td>
+            <td  align="center"><a href="#wedding">WEDDING</a></td>
+            <td  align="center"><a href="#entertainment">ENTERTAINMENT</a></td>
+        </tr>
+    </table>
+    <br>
+
+    <div class="gallery" id="wedding">
+        <ul>
+            <li><a href="picture/ii1.jpg"><img src="picture/ii1.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii2.jpg"><img src="picture/ii2.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii3.jpg"><img src="picture/ii3.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii4.jpg"><img src="picture/ii4.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii5.jpg"><img src="picture/ii5.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii6.jpg"><img src="picture/ii6.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii7.jpg"><img src="picture/ii7.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii8.jpg"><img src="picture/ii8.jpg" alt="" class="justify"></a></li>
+        </ul>
+
+    </div>
+    <div class="gallery" id="themed">
+        <ul>
+            <li><a href="picture/ii9.jpg"><img src="picture/ii9.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii10.jpg"><img src="picture/ii10.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii11.jpg"><img src="picture/ii11.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii12.jpg"><img src="picture/ii12.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii13.jpg"><img src="picture/ii13.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii14.jpg"><img src="picture/ii14.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii15.jpg"><img src="picture/ii15.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii16.jpg"><img src="picture/ii16.jpg" alt="" class="justify"></a></li>
+        </ul>
+
+    </div>
+    <div class="gallery" id="fundrasing">
+        <ul>
+            <li><a href="picture/ii17.jpg"><img src="picture/ii17.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii18.jpg"><img src="picture/ii18.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii19.jpg"><img src="picture/ii19.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii20.jpg"><img src="picture/ii20.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii21.jpg"><img src="picture/ii21.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii22.jpg"><img src="picture/ii22.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii23.jpg"><img src="picture/ii23.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii24.jpg"><img src="picture/ii24.jpg" alt="" class="justify"></a></li>
+        </ul>
+
+    </div>
+
+    <div class="gallery" id="entertainment">
+        <ul>
+            <li><a href="picture/ii25.jpg"><img src="picture/ii25.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii26.jpg"><img src="picture/ii26.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii27.jpg"><img src="picture/ii27.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii28.jpg"><img src="picture/ii28.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii29.jpg"><img src="picture/ii29.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii30.jpg"><img src="picture/ii30.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii31.jpg"><img src="picture/ii31.jpg" alt="" class="justify"></a></li>
+            <li><a href="picture/ii32.jpg"><img src="picture/ii32.jpg" alt="" class="justify"></a></li>
+        </ul>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+    <div class="footer">
+        <div class="footerf">
+            <div class="left"><img src="picture/screen shot01.png" alt="">
+            
+            </div>
+            <div class="center"> <p style="font-size: 16px; text-align: justify; line-height: 18px;">Contact address: No(209/A) , Times City Campus <br> Kamayut Township, YOngon <br>Contact Number : +95 912 345 567 <br> Contact Mail : Memo Creation@gmail.com</p></div>
+            <div class="right"><a href="#" style="color: black; line-height: 30px; text-decoration: none;">Back to top</a> | <a href="Home page.html" style="color: black; line-height: 20px; text-decoration: none;">View home page</a> 
+            
+                <div style="display: flex;  padding-inline: 12px; margin-top: 20px;">
+               
+                    <a href="https://www.instagram.com/" style="color: black;">
+                        <i class="fa-brands fa-instagram icon"></i>
+                    </a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.facebook.com/login.php/" style="color: black;">
+                        <i class="fa-brands fa-facebook icon"></i>
+                    </a>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.youtube.com/" style="color: black;">
+                        <i class="fa-brands fa-youtube icon"></i>
+                    </a>
+                </div>
+    
+           
+        </div>
+       
+    </div>
+
+    <div class="ef">&copf;Neon IT Daphney - All Right reserved</div>
+    <br><br>
+
+</body>
+</html>

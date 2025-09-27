@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memo Creation Kind words page</title>
+    <style>
+        table tr td {
+            width: 1500px;
+
+            table-layout: fixed;
+            /* Ensures equal column widths */
+            height: auto;
+
+        }
+
+
+        .header td {
+            width: 400px;
+            text-align: center;
+        }
+
+        .header td a {
+            text-decoration: none;
+            text-transform: uppercase;
+            color: black;
+
+        }
+
+        .header td a:hover {
+            color: #C8ACD6;
+
+        }
+        .bgi{
+            width: 100%;
+            height: 600px;
+            background-image: url(picture/b6.jpg);
+            background-size: cover;
+        }
+        .b1-1{
+            display: flex;
+        }
+        
+        .bfb{
+            width: 50%;
+            height: 150px;
+            background-color: transparent;
+           
+            margin-top: 200px;
+            margin-left: 25%;
+          text-align: center;
+          padding-bottom: 20px;
+            color: black;
+            background-image: linear-gradient(rgba(255, 250, 250, 0.5),rgba(255, 255, 255, 0.5));
+            border-radius: 20px;
+        }
+        .adj1{
+            font-size: 20px;
+
+        }
+        .adj2{
+            text-align: justify;
+            line-height: 20px;
+            padding: 20px;
+        }
+        .b1{
+            width: 80%;
+            height: 500px;
+           
+            margin: 0 auto;
+        }
+        .bf1{
+            display: flex;
+        }
+        .bfb1-left{
+            flex-basis: 40%;
+            height: 500px;
+            background-color: black;
+        }
+        .bfb1-right{
+            flex-basis: 60%;
+            height: 500px;
+            
+            padding: 30px;
+            padding-left: 0;
+            box-sizing: border-box;
+        }
+        .ib-1{
+            width: 80%;
+            height: 80px;
+            background-color: #F5DAD2;
+            margin-top: 40px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .ib-2{
+            width: 70%;
+            height: 350px;
+           
+            padding-top: 30px;
+            padding-left: 40px;
+            box-sizing: border-box;
+            
+        }
+        .adj3{
+            margin: 0;
+            padding: 0;
+        }
+        .adj4{
+            text-align: justify;
+            line-height: 30px;
+            padding-top: 0px;
+
+        }
+        .bbtn{
+            display: inline-block;
+            
+            background-color: #F5DAD2;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: white;
+            font-size: 16px;
+            margin-top: 50px;
+            box-sizing: border-box;
+        }
+        .b2{
+            width: 80%;
+            height: 300px;
+            
+            margin: 0 auto;
+        }
+        .bf2{
+            display: flex;
+        }
+        .bfb2-left{
+            flex-basis: 50%;
+            height: 300px;
+            
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .bfb2-right{
+            flex-basis: 45%;
+            height: 300px;
+            background-color: pink;
+            margin-left: 15px;
+            box-sizing: border-box;
+        }
+        .adj5{
+            padding: 20px;
+            line-height: 30px;
+
+        }
+        .b3{
+            width: 100%;
+            height: 600px;
+            background-color: #F5DAD2;
+        }
+        
+        .bf3-top{
+            width: 70%;
+            height: 400px;
+            
+            margin: 0 auto;
+            padding-top: 30px;
+            box-sizing: border-box;
+
+        }
+        .bf3-bottom{
+            width: 75%;
+            height: 150px;
+          
+            margin: 0 auto;
+        }
+        .adj6{
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            letter-spacing: 2px;
+            color: #777;
+        }
+        .adj7{
+            margin: 0;
+            text-align: center;
+        }
+        .adj8{
+            text-align: center;
+            line-height: 30px;
+        }
+        .adj9{
+            display: inline-block;
+            text-align: center;
+            background-image: linear-gradient(rgba(255, 250, 250, 0.5),rgba(255, 255, 255, 0.5));
+            
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: black;
+            font-size: 16px;
+            margin-left: 150px;
+            box-sizing: border-box;
+        }
+        .bottom-f{
+            display: flex;
+        }
+        .i1{
+            flex-basis: 20%;
+            height: 150px;
+            background-color: #fff;
+            margin-left: 10px;
+        }
+        .testimonials {
+            width: 80%;
+            margin: auto;
+            padding-top: 100px;
+            text-align: center;
+        }
+
+
+        .p1 {
+            font-size: 14px;
+            font-weight: 300;
+            line-height: 22px;
+            padding: 10px;
+            letter-spacing: 2px;
+            color: #777;
+        }
+
+        .col {
+            flex-basis: 31%;
+            border-radius: 10px;
+            margin-bottom: 5%;
+            text-align: left;
+            background: papayawhip;
+            padding: 25px;
+            cursor: pointer;
+            display: flex;
+
+        }
+
+        .col img {
+            height: 40px;
+            margin-left: 5px;
+            margin-right: 30px;
+            border-radius: 50px;
+        }
+
+        .testimonials1 {
+            width: 80%;
+            margin: auto;
+            padding-top: 100px;
+            text-align: center;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <table cellpadding="0" cellspacing="0">
+        <tr class="header">
+            <td><a href="About us.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">About us</p >
+                </a ></td>
+            <td><a href="Service.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">Service</p >
+                </a ></td>
+            <td><a href="package page.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">Package</p >
+                </a ></td>
+            <td><a href="Home page.html"><img src="picture/screen shot01.png" alt="logo"></a></td>
+            <td><a href="Blog.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">Blog</p >
+                </a ></td>
+            <td><a href="Portfolio.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">Protfolio</p >
+                </a ></td>
+            <td><a href="Contact us.html">
+                    <p style="font-size: 16px; letter-spacing: 2px;">Contact us</p >
+                </a ></td>
+        </tr>
+    </table>
+    <div class="bgi">
+        <div class="b1-1">
+            <div class="bfb"><h1 class="adj1">Made Event Planning Easy & Pretty </h1>
+                <p class="adj2">Welcome to our Event Planning Blog! Discover tips, creative ideas, and expert advice to make your events extraordinary. From budgeting and venue selection to innovative themes and guest experiences, we cover it all. Get inspired with the latest trends and success stories to ensure your next event is unforgettable.
+                </p>
+            
+            </div>
+        </div>
+    </div>
+
+    <br><br><br><br>
+    <div class="b1">
+        <div class="bf1">
+            <div class="bfb1-left"><img src="picture/ib1.jpg" alt="" width="100%" height="500px"></div>
+            <div class="bfb1-right">
+                <div class="ib-1"><h2 class="adj3">The Various Event Planning <br> We Offer</h2></div>
+                <div class="ib-2"><p class="adj4">We offer a wide range of event planning services for meeting your special needs.Whether you are organzing a birthday, wedding, coporate event or a comunity gathering , Our Team is stand here to bring Your vision in life. We handle eventhing from venue selection and theme design to catering and entertainment, ensuring a seamless and memorable experience for you and your guests</p>
+                <p class="bbtn">let Creation Unforgetable Memory With Us</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="b2">
+        <div class="bf2">
+            <div class="bfb2-left">
+                <h2>Event Planning Process</h2>
+                <ul class="adj5">
+                <li>Set a clear budget and stick to it.</li>
+                <li>Choose a venue that fits your event's theme and size.</li>
+                <li>Create a detailed timeline with tasks and deadlines.</li>
+                <li>Use checklists to stay organized and delegate tasks.</li>
+                <li>Have a backup plan for unexpected issues.</li>
+                <li>Gather feedback post-event to improve future events.</li>
+            </ul></div>
+            <div class="bfb2-right"><img src="picture/bp2.jpg" alt="" width="100%" height="300px"></div>
+        </div>
+    </div>
+<br><br><br><br>
+    <div class="b3">
+        <div class="bf3">
+            <div class="bf3-top"><p class="adj6">Create success event with us</p>
+            <h2 class="adj7">Success Stories</h2><hr style="border: px solid  black;" width="400px">
+            <p class="adj8">Memo Creation offers you the best event planning and event organizing services and we can make your dream come true. If it’s a floated event, a colorful wedding, or a celebration we give our best to make everything look great. Whether it’s choosing the perfect venue, conceptualizing unique decoration, organizing perfectly timed food and drinks, or finding the perfect entertainment appropriate for the certain occasion, we do it all flawlessly. Trust Memo Creation to offer you the best event such that it leaves you and your guests amazed and yearning for the next event.</p>
+            <p class="adj8">We work with you to make it stunning, whether the occasion be a masquerade ball, a gorgeous wedding or any kind of event –general or special, whatever the occasion may be- an anniversary, a special birthday, etc.</p>
+            <p class="adj9">Trust Memo Creation to make your event a memorable one, worth your investment and you and your guests <br> to savor on for the remaining of your chronological existence.</p>
+            </div>
+            <div class="bf3-bottom">
+                <div class="bottom-f">
+                <div class="i1"><img src="picture/pp1.jpg" alt="" width="100%" height="150px"></div>
+                <div class="i1"><img src="picture/pp2c.jpg" alt="" width="100%" height="150px"></div>
+                <div class="i1"><img src="picture/pp3.jpg" alt="" width="100%" height="150px"></div>
+                <div class="i1"><img src="picture/pp4.jpg" alt="" width="100%" height="150px"></div>
+                <div class="i1"><img src="picture/pp5.jpg" alt="" width="100%" height="150px"></div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <div class="testimonials">
+        <h1>What Our Customers Say</h1>
+        <p class="p1">THE VIEW POINT OF CUSTOMER</p >
+        <div class="row">
+            <div class="col">
+                <img src="picture/pr1.jpg" alt="">
+                <div>
+                    <p>Memo Creation really helped to make our company’s annual gala a night to remember! The professionalism and creativity were well exhibited from the onset of the event until the end. The theme that was used on the decorations was brilliant, and the communication between the caterers and entertainers was excellent. The team is hard-working and appropriately responsive to the needs and expectations of the client, so we have no complains. Memo Creation is the absolute best at any kind of event planning – I would truly recommend her services!
+                    </p >
+                    <h3>Christine Berkeley</h3>
+
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <img src="picture/pr3.jpg" alt="">
+            <div>
+                <p>Memo Creation planned my wedding and all the arrangements went as planned. This caterer did not spare anything; from the beautiful decorations to the excellent foods and drinks served. The team was extremely cooperative and all the procedure was quite hassle-free. Our guests were more than pleased with what we did and I really couldn’t find a flaw in the day. I would highly suggest Memo Creation for any special occasion that you may have.
+                </p >
+                <h3>Daphney</h3>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    <hr>
+    <table width="1500px" height="150px">
+        <tr>
+            <td width="375px" align="center">
+              Yangon Latha township <br> Street Latha CA 94158 <br>Tel:123-456-789 <br>
+              info@mysite.com
+            </td>
+            <td width="375px" align="center">
+                <span>2024 by Memo Creation</span> <br> <span>Productly created with</span> <br> <span>Neon.com</span>
+            </td>
+            <td width="75px" align="center">
+                <a href="https://www.youtube.com/" target="_blank"><img src="picture/yicon-removebg-preview.png" alt="icon" width="100px" height="100px"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.facebook.com/" target="_blank"><img src="picture/ficon-removebg-preview.png" alt="icon" width="75px" height="75px"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="https://www.instagram.com/" target="_blank"><img src="" alt=""><img src="picture/i3-removebg-preview.png" alt="icon" width="100px" height="100px"></a>
+            </td>
+            </td>
+            </td>
+            </td>
+                
+        </tr>
+
+</body>
+
+</html>

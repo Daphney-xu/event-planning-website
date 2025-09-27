@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         table tr td {
+            width: 1500px;
+            
+            table-layout: fixed; /* Ensures equal column widths */
+            height: auto;
+            
+        } 
+
+        
+        .header td{
+            width: 400px;
+            text-align: center;
+        }
+       
+        .header td a{
+            text-decoration: none;
+            text-transform: uppercase;
+            color: black;
+
+        }
+        .header td a:hover{
+            color: #C8ACD6;
+        }
+
+        .c1{
+            width: 100%;
+            height: 100px;
+            
+        }
+        .c1 h1,p{
+            text-align: center;
+        }
+        
+        .bgi{
+            width: 100%;
+            height: 600px;
+            background-image: url(picture/ii11.jpg);
+            background-size: cover;
+        }
+        .b1-1{
+            display: flex;
+        }
+        
+        .bfb{
+            width: 50%;
+            height: 100px;
+            background-color: transparent;
+           
+            margin-top: 250px;
+            margin-left: 25%;
+          text-align: center;
+          padding-bottom: 20px;
+            color: white;
+            background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5));
+            border-radius: 20px;
+        }
+        .b1{
+            width: 100%;
+            height: 150px;
+            background-color: #EEEDEB;
+        }
+        .bf1{
+            display: flex;
+        }
+        .bfb1-left{
+            flex-basis: 30%;
+            height: 150px;
+            
+            margin-left: 30px;
+            padding: 30px;
+            box-sizing: border-box;
+
+        }
+        .bfb2-right{
+            flex-basis: 55%;
+            height: 150px;
+            
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        h2.adj2{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: justify;
+            
+
+        }
+        p.adj3{
+            font-size: medium;
+            font-weight: 400;
+            text-align: justify;
+        }
+        .b2{
+            width: 100%;
+            height: 500px;
+            
+        }
+        .bf2{
+            display: flex;
+        }
+        .bfb2-left0{
+            flex-basis: 20%;
+            height: 350px;
+            background-color: #fff;
+        }
+        .bfb2-left1{
+            flex-basis: 20%;
+            height: 350px;
+            background-color: #fff;
+            margin-top: 100px;
+        }
+        .bfb2-right1{
+            flex-basis: 50%;
+            height: 400px;
+            padding: 20px;
+            margin-left: 70px;
+            margin-top: 50px;
+            background-color: #fff;
+            box-sizing: border-box;
+        }
+        .adjp1{
+            border: 7px solid #F5DAD2;
+        }
+        .btn{
+            display: inline-block;
+            text-decoration: none;
+            background-color: #F5DAD2;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            position: absolute;
+            color: white;
+            font-size: 16px;
+        }
+        .adjp2{
+            text-align: justify;
+            font-size: 17px;
+            line-height: 30px;
+        }
+        .b3{
+            width: 100%;
+            height: 500px;
+           
+        }
+        .bf3{
+            display: flex;
+        }
+        .right0{
+            flex-basis: 20%;
+            height: 350px;
+            background-color: #fff;
+            margin-top: 100px;
+            margin-left: 100px;
+            margin-right: 0;
+        }
+        .bfb3-right1{
+            width: 20%;
+            height: 350px;
+            background-color: white;
+            margin-right: 0;
+            margin-left: 0px;
+            
+        }
+        .bfb3-left1{
+            flex-basis: 50%;
+            height: 400px;
+            padding: 20px;
+            margin-left: 70px;
+            margin-top: 50px;
+            background-color: #fff;
+            box-sizing: border-box;
+        }
+       
+       .b4{
+        width: 80%;
+        height: 350px;
+        
+        margin: 0 auto;
+       }
+       .bf4{
+        display: flex;
+    
+       }
+       .bf4-left{
+        flex-basis: 30%;
+        height: 300px;
+        background-color:white;
+        margin-right: 50px;
+        border: 2px solid black;
+        box-sizing: border-box;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 10px 20px 3px;
+       }
+       .hadj{
+        width: 100%;
+        height: auto;
+       }
+       .adjh{
+        text-align: center;
+        margin: 0;
+        margin-bottom: 40px;
+       }
+        .cta{
+            margin: 100px auto;
+            width: 80%;
+            background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(picture/cta1.jpg);
+            background-position: center;
+            background-size: cover;
+            border-radius: 10px;
+            text-align: center;
+            padding: 100px 0;
+            
+        }
+        .cta h1{
+            color: #fff;
+            margin-bottom: 40px;
+            padding: 0;
+
+        }
+
+        .hero-btn{
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            border: 1px solid white;
+            padding: 12px 34px;
+            font-size: 13px;
+            background-color: transparent;
+            position: relative;
+         
+        }
+        .hero-btn:hover{
+            border: #C8ACD6;
+            background: #C8ACD6;
+            transition: 1s;
+        }
+    </style>
+</head>
+<body>
+    <table  cellpadding="0" cellspacing="0">
+        <tr class="header">
+            <td><a href="About us.html"><p style="font-size: 16px; letter-spacing: 2px;">About us</p></a></td>
+            <td><a href="Service.html"><p style="font-size: 16px; letter-spacing: 2px;">Service</p></a></td>
+            <td><a href="package page.html"><p style="font-size: 16px; letter-spacing: 2px;">Package</p></a></td>
+            <td><a href="Home page.html"><img src="picture/screen shot01.png" alt="logo"></a></td>
+            <td><a href="Blog.html"><p style="font-size: 16px; letter-spacing: 2px;">Blog</p></a></td>
+            <td><a href="Portfolio.html"><p style="font-size: 16px; letter-spacing: 2px;">Protfolio</p></a></td>
+            <td><a href="Contact us.html"><p style="font-size: 16px; letter-spacing: 2px;">Contact us</p></a></td>
+        </tr>
+    </table>
+
+    <div class="c1">
+        <h1>The Package We Offers</h1>
+            <p>SUPPORTING YOU WITH THE INTENTIONAL <br> CREATIVITY YOUR JOURNEY DESERVES</p>
+            <hr style="border: px solid  black;" width="500px" align="center">
+        </div>
+<br><br><br><br>
+        <div class="bgi">
+            <div class="b1-1">
+                <div class="bfb"><h1 class="adj1">Creating Your Impressive Story With <br> Our Memory Package </h1></div>
+            </div>
+        </div>
+
+        <div class="b1">
+            <div class="bf1">
+                <div class="bfb1-left"><h3 class="adj2">The variable package we have prepared for You <br>Choose one for creat your story</h3></div>
+                <div class="bfb2-right"><p class="adj3"> Welcome to our Memo event planning Package! Here you will be able to read lots of tips and ideas on how to make your events extraordinary. From the selection of the perfect venue to choosing great decorations and the right entertainment, we assist in events such as; weddings, corporate events, birthday celebrations and any other social forums.</p></div>
+            </div>
+        </div>
+        <br><br><br><br>
+        <div class="b2">
+            <div class="bf2">
+                <div class="bfb2-left0"><img src="picture/ep2.jpg" alt="" width="100%" height="350px" class="adjp1"></div>
+                <div class="bfb2-left1"><img src="picture/it2.jpg" alt="" width="100%" height="350px" class="adjp1"></div>
+                
+                <div class="bfb2-right1"><h2>The Basic Requirement  & Bronze Package</h2> <p class="adjp2">Our Bronze Package offers everything you need for a memorable event without breaking the bank. This package includes <i> <b>"elegant room decorations" </b></i>, 
+                    featuring colorful balloons and a personalized banner, designed to set the perfect atmosphere from the moment your guests arrive. Each table will be adorned with stylish centerpieces and thoughtful gifts for guests, ensuring a 
+                    cohesive and attractive look that complements your event's theme. </p>
+                <p class="adjp2"> To keep the energy high and the mood lively, our package includes
+                    <i><b> "professional DJ entertainment"</b></i>, playing a curated mix of your favorite tunes to keep guests dancing and entertained throughout the event. Also provides a delightful culinary experience with a variety of delicious <i><b>"cold buffect"</b></i>. Let us take care of the logistics so you can relax and enjoy your celebration, confident that everything is taken care of.</p>
+                <a href="Contact us.html" class="btn">Get Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="b3">
+            <div class="bf3">
+                <div class="bfb3-left1">><h2>Mid-Tired Offering & Silver Package</h2> <p class="adjp2">The Silver Package improves the event experience provided in the Bronze Package to a more classy look. It entails <i><b>"the creation of 
+                    invitations" </b></i> by professional graphic designers to make your guests identify with the theme of the party, and the<i><b>"cleanup services"</b></i> to guarantee that the compound left behind is as clean as it was before the party. You can dance to the tunes of a <b> <i> "live band"</i></b> to enable you make your celebration a lively one by complementing it with extra energy.</p>
+                    <p class="adjp2">The extra option in the Silver Package is a table for <i><b>"cold buffet"</b></i> with a selected type of meals and also the availability of <i><b>"soft drinks"</b></i> for the meal. This package is apt for those who want that extra touch of class, where you are able to order on extra services and selections in order to ensure that your event is special and hassle free.</p>
+                    <a href="Contact us.html" class="btn">Get Now</a> </div>
+                <div class="right0"><img src="picture/Special Activity.jpg" alt=""  width="100%" height="350px" class="adjp1"></div>
+                <div class="bfb3-right1"><img src="picture/ep3.jpg" alt="" width="100%" height="350px" class="adjp1"></div>
+                
+                
+               
+            </div>
+        </div>
+<br><br><br>
+        <div class="b2">
+            <div class="bf2">
+                <div class="bfb2-left0"><img src="picture/ep4.jpg" alt="" width="100%" height="350px" class="adjp1"></div>
+                <div class="bfb2-left1"><img src="picture/ii1.jpg" alt="" width="100%" height="350px" class="adjp1"></div>
+                
+                <div class="bfb2-right1"><h2> Top-Tier Services & Gold package</h2> <p class="adjp2">The Gold Package builds up the Silver Package to offer all round high-quality essential services that enhance the event.
+                     It contains all facilities of the Silver Package like live band, <i><b> "hot and cold buffet and Soft drinks"</b></i>. In addition, they offer
+                       <i> <b> "personnel to coordinate"</b></i> all these issues and guarantee you a successful celebration.</p>
+                <p class="adjp2">In addition to these improvements, help in choosing a place to stay for the guests and ordering transport are also
+                     provided by the organizers within the <i><b>"framework"</b></i> of the 
+                    Gold Package, so that your event would be as comfortable as possible. For that extra special flourish we also make sure to 
+                    provide a <i> <b> "live magician"</b> </i> for the children to wonder at. 
+
+                </p>
+                <a href="Contact us.html" class="btn">Get Now</a>
+                </div>
+            </div>
+        </div>
+    <br><br><br><br>
+    <div class="hadj"><h1 class="adjh"><i>Advice For Each Package</i></h1></div>
+        <div class="b4">
+            <div class="bf4">
+                <div class="bf4-left"><h2 style="text-align: center; margin: 0;">Bronze Package</h2>
+                    <p>Bronze package is for all those who do not want to indulge heavily on an event organizing process yet do not want a raw experience. Due to its size and simplicity of design, it is most suitable for small to medium events like birthday parties and weddings, communions, or any event where simple decoration and simple meal served using the buffet tables will do. This package should suit any host who wants to be affordable and at the same time make the guest have as much fun as possible.
+                </p></div>
+                <div class="bf4-left"><h2 style="text-align: center; margin: 0;">Silver Package</h2>
+                <p>
+                    Tailored for intermediate quantity events such as elegant weddings, splendid birthdays or business meetings and seminars, Silver Package is provided. Specifically, it is suitable for clients who desire for perfect appearance for invitation cards, hiring entertainers, enhanced quality of food through buffet and do not want to bother to prepare everything on their own, and clean up after the event. In effect, this package is for clients with a desire of holding a better and more memorable occasion.
+
+                </p></div>
+                <div class="bf4-left">
+                    <h2 style="text-align: center; margin: 0;">Gold Package</h2>
+                    <p>The Gold Package is perfect for clients who are planning for their receptions such as wedding ceremonies, business/Corporation meetings, or any other grand event. It is ideal for those clients who relish a smooth and lavish programme, along with other services such as personnel, house, transportation, and entertainment. This package is suited to people who want the very best in the way the event is catered for, right from the menu selection to the manner in which it is served out.</p>
+                </div>
+            </div>
+        </div>
+    <section class="cta">
+        <h1>Enroll For Our Service <br>Anywhere From The World</h1>
+        <a href="Contact us.html" class="hero-btn">CONTACT US</a>
+    </section>
+</body>
+</html>
